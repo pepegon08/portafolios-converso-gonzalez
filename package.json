@@ -1,0 +1,11 @@
+{
+  "name": "portfolios-pedro-converso-gonzalez",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dos portfolios profesionales convertidos desde Figma a sitio web",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "build": "node scripts/check.mjs"
+  },
+  "engines": {"node": ">=18"}
+}
