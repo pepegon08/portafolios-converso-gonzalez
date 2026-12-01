@@ -1,32 +1,29 @@
 # Portfolios de Pedro Converso y Pedro González
 
-Sitio web estático basado en los diseños finales de Figma. Incluye tres rutas:
+Sitio web hecho con Next.js y React, basado en los diseños finales de Figma.
 
 - `/` — portada con los dos portfolios.
 - `/converso/` — portfolio de Pedro Converso.
 - `/gonzalez/` — portfolio de Pedro González.
 
-## Ejecutar localmente
+## Ver el sitio en tu computadora
 
-Requiere Node.js 18 o superior (para el build) y Python 3 para el servidor opcional.
+Requiere Node.js 20.9 o superior.
 
 ```bash
-npm run build
-python3 -m http.server 3000 --directory dist
+npm ci
+npm run dev
 ```
 
-Abrí `http://localhost:3000`.
+Abrí [http://localhost:3000](http://localhost:3000). En Windows, si PowerShell bloquea `npm.ps1`, usá `npm.cmd ci` y `npm.cmd run dev`.
 
-## Publicar en Vercel
+## Compilar y publicar
 
-1. Descomprimí el ZIP y creá un repositorio de GitHub con el contenido de esta carpeta.
-2. En https://vercel.com/new elegí **Import Git Repository** y seleccioná el repositorio.
-3. Vercel usará `npm run build` y publicará la carpeta `dist` (ambas opciones están declaradas en `vercel.json`).
-4. Hacé clic en **Deploy**. Las rutas estarán en `/converso/` y `/gonzalez/` de tu dominio.
+Ejecutá `npm run build` para generar el sitio estático en `out/`. Para publicarlo en Vercel, importá el repositorio con el preset de Next.js y usá la configuración incluida en `vercel.json`.
 
-## Pendientes
+## Pendientes de contenido
 
-- Reemplazar los enlaces de contacto de ambas páginas por emails reales (buscá `mailto:?subject=` en los dos archivos `index.html`).
-- Si se consigue una captura real del proyecto LegalMind, se puede incorporar en el lugar de las maquetas conceptuales.
+- Completar las direcciones de correo en los enlaces `mailto:` de ambas páginas.
+- Incorporar una captura real de LegalMind si se consigue una para reemplazar la maqueta conceptual.
 
-Todas las imágenes del directorio `assets/` son copias locales de los archivos proporcionados para el portfolio. No se cargan desde Figma en tiempo de ejecución.
+Las imágenes originales están en `public/assets/`.
