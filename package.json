@@ -4,8 +4,15 @@
   "version": "1.0.0",
   "description": "Dos portfolios profesionales convertidos desde Figma a sitio web",
   "scripts": {
-    "dev": "python3 -m http.server 3000",
-    "build": "node scripts/check.mjs"
+    "dev": "next dev",
+    "build": "next build"
   },
-  "engines": {"node": ">=18"}
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
 }
